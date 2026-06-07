@@ -1,0 +1,26 @@
+[
+  {
+    "id": "CL001",
+    "nama": "Andi Wijaya",
+    "jurusan": "Teknik Informatika",
+    "visi": "Mewujudkan organisasi mahasiswa yang transparan, inovatif, dan berprestasi",
+    "misi": "Meningkatkan kegiatan akademik dan non-akademik, mempererat solidaritas mahasiswa",
+    "jumlah_suara": 0
+  },
+  {
+    "id": "CL002",
+    "nama": "Sari Indah",
+    "jurusan": "Sistem Informasi",
+    "visi": "Membangun iklim kampus yang kreatif, inklusif, dan berdampak nyata",
+    "misi": "Mengembangkan program beasiswa, pelatihan kepemimpinan, dan kerjasama industri",
+    "jumlah_suara": 0
+  },
+  {
+    "id": "CL003",
+    "nama": "Doni Firmansyah",
+    "jurusan": "Manajemen Informatika",
+    "visi": "Menjadikan BEM sebagai wadah aspirasi dan pengembangan potensi mahasiswa",
+    "misi": "Merevitalisasi program kerja BEM, meningkatkan komunikasi antar jurusan",
+    "jumlah_suara": 0
+  }
+]

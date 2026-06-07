@@ -1,0 +1,50 @@
+[
+  {
+    "id": "PM001",
+    "nama": "Nadia Fitriani",
+    "jurusan": "TI",
+    "sudah_memilih": false
+  },
+  {
+    "id": "PM002",
+    "nama": "Budi Santoso",
+    "jurusan": "SI",
+    "sudah_memilih": false
+  },
+  {
+    "id": "PM003",
+    "nama": "Siti Rahayu",
+    "jurusan": "TI",
+    "sudah_memilih": false
+  },
+  {
+    "id": "PM004",
+    "nama": "Ahmad Fauzi",
+    "jurusan": "MI",
+    "sudah_memilih": false
+  },
+  {
+    "id": "PM005",
+    "nama": "Dewi Lestari",
+    "jurusan": "TI",
+    "sudah_memilih": false
+  },
+  {
+    "id": "PM006",
+    "nama": "Rizky Pratama",
+    "jurusan": "SI",
+    "sudah_memilih": false
+  },
+  {
+    "id": "PM007",
+    "nama": "Fitriani Putri",
+    "jurusan": "MI",
+    "sudah_memilih": false
+  },
+  {
+    "id": "PM008",
+    "nama": "Hendra Kusuma",
+    "jurusan": "TI",
+    "sudah_memilih": false
+  }
+]
